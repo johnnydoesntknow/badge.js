@@ -1,0 +1,8 @@
+sudo supervisorctl restart iopn:iopn-backend
+sudo supervisorctl restart iopn:iopn-telegram-bot
+sudo supervisorctl stop iopn:iopn-telegram-bot
+# In one terminal
+sudo tail -f /var/log/supervisor/iopn-telegram-bot.log
+
+# In another terminal, watch backend logs
+sudo tail -f /var/log/supervisor/iopn-backend.log
